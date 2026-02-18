@@ -1,0 +1,25 @@
+# Ignore sensitive files and folders
+config.php
+db-config.php
+smtp-config.php
+*.log
+*.env
+*.bak
+*.tmp
+data/*.json
+lib/PHPMailer.php
+lib/SMTP.php
+lib/Exception.php
+
+# Ignore OS and IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.idea/
+.vscode/
+*.code-workspace
+
+# Ignore vendor and dependency folders
+vendor/
+node_modules/
